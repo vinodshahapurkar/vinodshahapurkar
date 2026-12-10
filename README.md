@@ -48,6 +48,14 @@
 ---
 
 ## 📌 Featured Projects
+**###🛒 NovaCart – E-Commerce Web Application**
+- Full-stack e-commerce platform for online shopping
+- User authentication and account management
+- Browse products and explore categories
+- Shopping cart and wishlist functionality
+- Order management and payment integration
+- Admin dashboard for managing products and orders
+- MongoDB database for storing application data
 
 ### 🌾 Work Tracker Platform
 - Task management and work tracking system
