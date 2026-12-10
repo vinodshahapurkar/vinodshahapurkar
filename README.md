@@ -48,7 +48,7 @@
 ---
 
 ## 📌 Featured Projects
-**###🛒 NovaCart – E-Commerce Web Application**
+**🛒 NovaCart – E-Commerce Web Application**
 - Full-stack e-commerce platform for online shopping
 - User authentication and account management
 - Browse products and explore categories
