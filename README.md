@@ -56,6 +56,8 @@
 - Order management and payment integration
 - Admin dashboard for managing products and orders
 - MongoDB database for storing application data
+  Tech: React.js, Node.js, Express.js, MongoDB, JavaScript
+  Live Demo: https://nova-cart-ecommerce-brown.vercel.app
 
 ### 🌾 Work Tracker Platform
 - Task management and work tracking system
