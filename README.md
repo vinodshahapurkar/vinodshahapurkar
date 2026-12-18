@@ -27,7 +27,7 @@
 
 ### Backend
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,php,python" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,php,python,java,java-springboot" />
 </p>
 
 ### Database
