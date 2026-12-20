@@ -42,7 +42,7 @@
 
 ### Tools
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,postman" />
+<img src="https://skillicons.dev/icons?i=git,github,npm,vscode,eclipse,postman" />
 </p>
 
 ---
