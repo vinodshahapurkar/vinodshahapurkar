@@ -13,7 +13,7 @@
 - 💻 Java Full Stack Developer | MERN Stack Developer
 - 🌱 Currently exploring Advanced Java, Spring Boot, and Full Stack Development.
 - 🚀 Passionate about building responsive, scalable, and user-friendly web applications.
-- 🤝 Open to internships and freelance opportunities
+- 🤝 Open to Full Stack Developer, Java Developer, and Software Developer opportunities.
 - 📫 Reach me at **vinodshahapurkar.2003@gmail.com**
 
 ---
