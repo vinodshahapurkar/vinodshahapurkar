@@ -9,7 +9,7 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 MCA Student
+- 🎓 MCA Student | KLE Technological University
 - 💻 Java Full Stack Developer
 - 🌱 Currently learning **Advanced Java **
 - 🚀 Passionate about building responsive and scalable web applications
