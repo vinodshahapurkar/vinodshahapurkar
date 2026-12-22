@@ -11,8 +11,8 @@
 
 - 🎓 MCA Student | KLE Technological University
 - 💻 Java Full Stack Developer | MERN Stack Developer
-- 🌱  Currently exploring Advanced Java, Spring Boot, and Full Stack Development.
-- 🚀 Passionate about building responsive and scalable web applications
+- 🌱 Currently exploring Advanced Java, Spring Boot, and Full Stack Development.
+- 🚀 Passionate about building responsive, scalable, and user-friendly web applications.
 - 🤝 Open to internships and freelance opportunities
 - 📫 Reach me at **vinodshahapurkar.2003@gmail.com**
 
