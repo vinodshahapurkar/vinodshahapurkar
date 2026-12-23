@@ -14,6 +14,7 @@
 - 🌱 Currently exploring Advanced Java, Spring Boot, and Full Stack Development.
 - 🚀 Passionate about building responsive, scalable, and user-friendly web applications.
 - 🤝 Open to Full Stack Developer, Java Developer, and Software Developer opportunities.
+- 📚 Always eager to learn new technologies and improve my problem-solving skills.
 - 📫 Reach me at **vinodshahapurkar.2003@gmail.com**
 
 ---
