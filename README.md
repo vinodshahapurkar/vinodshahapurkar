@@ -16,7 +16,7 @@
 - 🔨 Experienced in developing projects using Java, Spring Boot, React.js, Node.js, Express.js, PHP, MySQL, and MongoDB.
 - 🤝 Open to Full Stack Developer, Java Developer, and Software Developer opportunities.
 - 📚 Always eager to learn new technologies and improve my problem-solving skills.
-- 📫 Reach me at **vinodshahapurkar.2003@gmail.com**
+- 📫 Reach me at **vinodshahapurkar932@gmail.com**
 
 ---
 
